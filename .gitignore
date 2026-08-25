@@ -1,0 +1,38 @@
+# Build outputs and generated binaries
+Output/
+**/build/
+**/Debug/
+**/Release/
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.s19
+*.htm
+*.dep
+*.lnp
+*.scvd
+
+# Keil and embedded IDE user state
+*.uvoptx
+*.uvguix.*
+**/.eide/log/
+**/.eide/*.json
+**/.vscode/*.user
+**/.vscode/launch.json
+
+# Local assistant/editor settings
+.claude/
+.idea/
+
+# OS/editor noise
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+
+# Keep only the FreeRTOS kernel sources used by this STM32 project.
+FreeRTOS/FreeRTOS-LTS/*
