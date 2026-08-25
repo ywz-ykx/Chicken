@@ -19,8 +19,10 @@ Output/
 # Keil and embedded IDE user state
 *.uvoptx
 *.uvguix.*
+**/.cmsis/
 **/.eide/log/
 **/.eide/*.json
+**/.eide/*.bak-*
 **/.vscode/*.user
 **/.vscode/launch.json
 
